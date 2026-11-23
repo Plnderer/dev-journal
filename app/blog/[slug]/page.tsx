@@ -23,6 +23,10 @@ const coverDetails: Record<string, { alt: string; caption: string }> = {
     alt: "Two miniature houses with speech bubbles, joined by a brass path and a green checkmark",
     caption: "AI-generated illustration of a private conversation opening after the requester accepts an offer.",
   },
+  "village-outreach-week-8": {
+    alt: "A lime line connects a violet notification bell to a member card in a protective sleeve",
+    caption: "AI-generated cover illustration of private notifications and member cards.",
+  },
 };
 const defaultCoverDetails = {
   alt: "Illustration of a paper neighborhood surrounded by a document draft, interface sketches, and color samples on a planning worktable",
