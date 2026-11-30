@@ -27,6 +27,10 @@ const coverDetails: Record<string, { alt: string; caption: string }> = {
     alt: "A lime line connects a violet notification bell to a member card in a protective sleeve",
     caption: "AI-generated cover illustration of private notifications and member cards.",
   },
+  "village-outreach-week-9": {
+    alt: "A calendar with one time slot highlighted beside a checkmark and five stars",
+    caption: "AI-generated cover illustration of scheduling help and leaving a rating.",
+  },
 };
 const defaultCoverDetails = {
   alt: "Illustration of a paper neighborhood surrounded by a document draft, interface sketches, and color samples on a planning worktable",
