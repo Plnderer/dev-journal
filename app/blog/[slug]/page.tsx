@@ -31,6 +31,10 @@ const coverDetails: Record<string, { alt: string; caption: string }> = {
     alt: "A calendar with one time slot highlighted beside a checkmark and five stars",
     caption: "AI-generated cover illustration of scheduling help and leaving a rating.",
   },
+  "village-outreach-week-10": {
+    alt: "A hand places an amber appointment tile on a calendar while a teal tile stays in its original slot",
+    caption: "AI-generated illustration of a proposed grocery pickup time alongside the confirmed time.",
+  },
 };
 const defaultCoverDetails = {
   alt: "Illustration of a paper neighborhood surrounded by a document draft, interface sketches, and color samples on a planning worktable",
