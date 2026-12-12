@@ -35,6 +35,10 @@ const coverDetails: Record<string, { alt: string; caption: string }> = {
     alt: "A hand places an amber appointment tile on a calendar while a teal tile stays in its original slot",
     caption: "AI-generated illustration of a proposed grocery pickup time alongside the confirmed time.",
   },
+  "village-outreach-week-11": {
+    alt: "Paper neighborhood map with two teal request pins inside a circular search radius and one amber pin outside it",
+    caption: "AI-generated illustration of the nearby search test. Both equivalent distances include the same two requests.",
+  },
 };
 const defaultCoverDetails = {
   alt: "Illustration of a paper neighborhood surrounded by a document draft, interface sketches, and color samples on a planning worktable",
